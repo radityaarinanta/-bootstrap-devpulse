@@ -3,28 +3,28 @@
     "service": "GITHUB_API_REST",
     "endpoint": "https://api.github.com/zen",
     "status": "OPERATIONAL",
-    "latencyMs": 38,
+    "latencyMs": 37,
     "uptimePercent": 99.98,
     "region": "GLOBAL_EDGE",
-    "lastChecked": "2026-11-29T00:43:19.098Z"
+    "lastChecked": "2026-11-29T12:16:34.980Z"
   },
   {
     "service": "CLOUDFLARE_EDGE_DNS",
     "endpoint": "https://1.1.1.1/dns-query",
     "status": "OPERATIONAL",
-    "latencyMs": 14,
+    "latencyMs": 15,
     "uptimePercent": 99.99,
     "region": "ANYCAST",
-    "lastChecked": "2026-11-29T00:43:19.098Z"
+    "lastChecked": "2026-11-29T12:16:34.980Z"
   },
   {
     "service": "NPM_REGISTRY",
     "endpoint": "https://registry.npmjs.org/-/ping",
     "status": "OPERATIONAL",
-    "latencyMs": 24,
+    "latencyMs": 38,
     "uptimePercent": 99.95,
     "region": "US_EAST",
-    "lastChecked": "2026-11-29T00:43:19.098Z"
+    "lastChecked": "2026-11-29T12:16:34.980Z"
   },
   {
     "service": "SUPABASE_EDGE",
@@ -33,7 +33,7 @@
     "latencyMs": 52,
     "uptimePercent": 99.92,
     "region": "EU_CENTRAL",
-    "lastChecked": "2026-11-29T00:43:19.098Z"
+    "lastChecked": "2026-11-29T12:16:34.980Z"
   },
   {
     "service": "OPENAI_GATEWAY",
@@ -42,15 +42,15 @@
     "latencyMs": 80,
     "uptimePercent": 99.89,
     "region": "US_WEST",
-    "lastChecked": "2026-11-29T00:43:19.098Z"
+    "lastChecked": "2026-11-29T12:16:34.980Z"
   },
   {
     "service": "GOOGLE_DNS_HTTPS",
     "endpoint": "https://dns.google/resolve",
     "status": "OPERATIONAL",
-    "latencyMs": 18,
+    "latencyMs": 11,
     "uptimePercent": 99.99,
     "region": "GLOBAL_ANYCAST",
-    "lastChecked": "2026-11-29T00:43:19.098Z"
+    "lastChecked": "2026-11-29T12:16:34.980Z"
   }
 ]
