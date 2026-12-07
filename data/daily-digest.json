@@ -1,7 +1,7 @@
 [
   {
-    "id": "DIG-899",
-    "timestamp": "2026-12-06T12:17:10.547Z",
+    "id": "DIG-895",
+    "timestamp": "2026-12-07T01:20:32.398Z",
     "category": "DATABASE",
     "tag": "POSTGRES_SQL",
     "title": "Concurrent Materialized View Refresh with Zero Table Locks",
