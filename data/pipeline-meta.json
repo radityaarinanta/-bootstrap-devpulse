@@ -2,17 +2,17 @@
   "system": "DEVPULSE_TELEMETRY_ENGINE",
   "version": "1.5.0",
   "status": "OPERATIONAL",
-  "lastSync": "2026-12-13T12:08:46.000Z",
-  "syncCycle": 2980,
+  "lastSync": "2026-12-17T12:26:21.000Z",
+  "syncCycle": 2985,
   "activeNodes": 6,
   "telemetryHealth": 99.98,
   "schedule": {
-    "weekNumber": 50,
+    "weekNumber": 51,
     "activeDays": [
-      0,
       1,
       2,
-      3
+      3,
+      4
     ]
   },
   "config": {
