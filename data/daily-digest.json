@@ -1,7 +1,7 @@
 [
   {
-    "id": "DIG-881",
-    "timestamp": "2027-01-01T11:33:17.527Z",
+    "id": "DIG-880",
+    "timestamp": "2027-01-01T11:33:17.605Z",
     "category": "ARCH_PATTERN",
     "tag": "SYSTEM_DESIGN",
     "title": "Circuit Breaker State Machine with Exponential Fallback",
