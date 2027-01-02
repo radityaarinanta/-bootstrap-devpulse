@@ -6,7 +6,7 @@
     "latencyMs": 38,
     "uptimePercent": 99.98,
     "region": "GLOBAL_EDGE",
-    "lastChecked": "2027-01-02T00:50:04.638Z"
+    "lastChecked": "2027-01-02T00:50:04.699Z"
   },
   {
     "service": "CLOUDFLARE_EDGE_DNS",
@@ -15,42 +15,42 @@
     "latencyMs": 17,
     "uptimePercent": 99.99,
     "region": "ANYCAST",
-    "lastChecked": "2027-01-02T00:50:04.638Z"
+    "lastChecked": "2027-01-02T00:50:04.699Z"
   },
   {
     "service": "NPM_REGISTRY",
     "endpoint": "https://registry.npmjs.org/-/ping",
     "status": "OPERATIONAL",
-    "latencyMs": 25,
+    "latencyMs": 37,
     "uptimePercent": 99.95,
     "region": "US_EAST",
-    "lastChecked": "2027-01-02T00:50:04.638Z"
+    "lastChecked": "2027-01-02T00:50:04.699Z"
   },
   {
     "service": "SUPABASE_EDGE",
     "endpoint": "https://api.supabase.com/v1/health",
     "status": "OPERATIONAL",
-    "latencyMs": 47,
+    "latencyMs": 46,
     "uptimePercent": 99.92,
     "region": "EU_CENTRAL",
-    "lastChecked": "2027-01-02T00:50:04.638Z"
+    "lastChecked": "2027-01-02T00:50:04.699Z"
   },
   {
     "service": "OPENAI_GATEWAY",
     "endpoint": "https://status.openai.com/api/v2/status.json",
     "status": "OPERATIONAL",
-    "latencyMs": 82,
+    "latencyMs": 79,
     "uptimePercent": 99.89,
     "region": "US_WEST",
-    "lastChecked": "2027-01-02T00:50:04.638Z"
+    "lastChecked": "2027-01-02T00:50:04.699Z"
   },
   {
     "service": "GOOGLE_DNS_HTTPS",
     "endpoint": "https://dns.google/resolve",
     "status": "OPERATIONAL",
-    "latencyMs": 20,
+    "latencyMs": 10,
     "uptimePercent": 99.99,
     "region": "GLOBAL_ANYCAST",
-    "lastChecked": "2027-01-02T00:50:04.638Z"
+    "lastChecked": "2027-01-02T00:50:04.699Z"
   }
 ]
